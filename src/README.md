@@ -2,14 +2,17 @@ Hur kör man programmet: Vilken fil man kör, och raderna som syns i Run-fönstr
 
 Svar:
 
+För många passagerare! Ändringen stoppades.
 ABC123, passagerare: 20/50, maxhastighet: 100
 XYZ789, passagerare: 4/5, maxhastighet: 120
 DEF456, passagerare: 2/2, maxhastighet: 80
 Bussen kör enligt tidtabell.
 Personbilen kör på vägen.
 Lastbilen transporterar gods.
+Antal fordon: 3
 
 Process finished with exit code 0
+
 -------------------------------------------------------------------------------
 Felsökning: Ett fel eller problem du stötte på, till exempel ett rött fel i
 IntelliJ eller en rad som blev fel i utskriften, och hur du löste det.
