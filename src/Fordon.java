@@ -1,4 +1,4 @@
-public class Fordon {
+public abstract class Fordon {
     private final String registreringsNr;
     private final int maxHastighet;
     private final int maxPassagerare;
@@ -27,9 +27,7 @@ public class Fordon {
         return false;
     }
 
-    public void framfor() {
-        System.out.println("Fordonet framförs.");
-    }
+    public abstract void framfor();
 
     public void visa() {
         System.out.println(
