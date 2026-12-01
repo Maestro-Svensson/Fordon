@@ -1,14 +1,19 @@
 public abstract class Fordon {
+
     private final String registreringsNr;
     private final int maxHastighet;
     private final int maxPassagerare;
     private int antalPassagerare;
+
+    private static int antalFordon = 0;
 
     public Fordon(String registreringsNr, int maxHastighet, int maxPassagerare) {
         this.registreringsNr = registreringsNr;
         this.maxHastighet = maxHastighet;
         this.maxPassagerare = maxPassagerare;
         this.antalPassagerare = 0;
+
+        antalFordon++;
     }
 
     public boolean laggTillPassagerare(int antal) {
@@ -25,6 +30,26 @@ public abstract class Fordon {
             return true;
         }
         return false;
+    }
+
+    public String getRegistreringsNr() {
+        return registreringsNr;
+    }
+
+    public int getMaxHastighet() {
+        return maxHastighet;
+    }
+
+    public int getMaxPassagerare() {
+        return maxPassagerare;
+    }
+
+    public int getAntalPassagerare() {
+        return antalPassagerare;
+    }
+
+    public static int getAntalFordon() {
+        return antalFordon;
     }
 
     public abstract void framfor();

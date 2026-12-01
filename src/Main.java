@@ -1,4 +1,9 @@
 public class Main {
+
+    public static void korFordon(Fordon fordon) {
+        fordon.framfor();
+    }
+
     public static void main(String[] args) {
 
         Buss buss = new Buss("ABC123");
@@ -9,12 +14,20 @@ public class Main {
         bil.laggTillPassagerare(4);
         lastbil.laggTillPassagerare(2);
 
-        buss.visa();
-        bil.visa();
-        lastbil.visa();
+        if (!bil.laggTillPassagerare(10)) {
+            System.out.println("För många passagerare! Ändringen stoppades.");
+        }
 
-        buss.framfor();
-        bil.framfor();
-        lastbil.framfor();
+        Fordon[] fordon = {buss, bil, lastbil};
+
+        for (int i = 0; i < fordon.length; i++) {
+            fordon[i].visa();
+        }
+
+        korFordon(buss);
+        korFordon(bil);
+        korFordon(lastbil);
+
+        System.out.println("Antal fordon: " + Fordon.getAntalFordon());
     }
 }
