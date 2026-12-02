@@ -10,13 +10,10 @@ public class Main {
         Personbil bil = new Personbil("XYZ789");
         Lastbil lastbil = new Lastbil("DEF456");
 
-        buss.laggTillPassagerare(20);
+        buss.laggTillPassagerare(60);
         bil.laggTillPassagerare(4);
         lastbil.laggTillPassagerare(2);
 
-        if (!bil.laggTillPassagerare(10)) {
-            System.out.println("För många passagerare! Ändringen stoppades.");
-        }
 
         Fordon[] fordon = {buss, bil, lastbil};
 

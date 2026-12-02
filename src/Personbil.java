@@ -1,7 +1,7 @@
 public class Personbil extends Fordon {
 
     public Personbil(String registreringsNr) {
-        super(registreringsNr, 120, 5);
+        super(registreringsNr, 220, 5);
     }
 
     @Override
